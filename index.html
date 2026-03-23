@@ -14,44 +14,29 @@
 </head>
 
 <body>
-    <!-- Поле имени -->
-    <label for="name">Имя</label>
-    <input type="text" id="name" name="name" placeholder="Иван">
+    <section>
+        <header>
+            <h1>Student Login</h1>
+            <h3>Access your student account</h3>
+        </header>
+        <form action="/api/register" method="post">
 
-    <!-- Поле email -->
-    <label for="email">Email</label>
-    <input type="email" id="email" name="email" placeholder="ivan@mail.ru">
+            <!-- Поле email -->
+            <label for="email">Email or Student ID</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email or student ID">
 
-    <!-- Поле пароля -->
-    <label for="password">Пароль</label>
-    <input type="password" id="password" name="password" placeholder="Минимум 8 символов">
+            <!-- Поле пароля -->
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password">
 
-    <label>
-        <input type="checkbox" name="agree" value="yes">
-        Я принимаю условия использования
-    </label>
-
-   
-
-    <fieldset>
-        <legend>Интересы</legend>
-        <label><input type="checkbox" name="interest" value="design"> Дизайн</label>
-        <label><input type="checkbox" name="interest" value="dev"> Разработка</label>
-        <label><input type="checkbox" name="interest" value="marketing"> Маркетинг</label>
-    </fieldset>
-
-
-    <form action="/api/register" method="post">
-        <button type="submit">Отправить</button>
-    </form>
-
-    <!-- На странице входа (login.html) -->
-    <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
-
-    <!-- На странице регистрации (register.html) -->
-    <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
-
-
+            <label>
+                <input type="checkbox" name="agree" value="yes">
+                Remember me
+            </label>
+            <a href="register.html">Forget password?</a>
+            <button type="submit">Log In</button>
+        </form>
+    </section>
 </body>
 
 </html>
