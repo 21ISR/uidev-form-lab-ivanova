@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <title>Document</title>
+</head>
+
+<body>
+    <section>
+        <header>
+            <h1>Student Registration</h1>
+            <p>Create your student account</p>
+        </header>
+        <form action="">
+            <fieldset>
+                <label for="fullname">Full Name</label>
+                <input type="fullname" name="fullname" placeholder="Enter your full name">
+            </fieldset>
+            <fieldset>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+            </fieldset>
+            <fieldset>
+                <label for="studentid">Student ID</label>
+                <input type="studentid" name="studentid" placeholder="Enter your student ID">
+            </fieldset>
+            <label for="role">Select Program</label>
+            <select id="role" name="role">
+                <option value="">Choose your program</option>
+                <option value="student">Студент</option>
+                <option value="teacher">Преподаватель</option>
+                <option value="other">Другое</option>
+            </select>
+            <fieldset>
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a password">
+            </fieldset>
+            <fieldset>
+                <label for="confpassword">Confirm Password</label>
+                <input type="confpassword" id="confpassword" name="confpassword" placeholder="Confirm your password">
+            </fieldset>
+            <label>
+                <input type="checkbox" name="remember" value="yes">
+                I agree to the Terms of Service and Privacy Policy
+            </label>
+            <button class="btn submit" type="submit">Create Account</button>
+        </form>
+        <footer>
+            <p>Already have an account? <a class="zabil" href="index.html"> Log in</a></p>
+        </footer>
+    </section>
+</body>
+
+</html>
